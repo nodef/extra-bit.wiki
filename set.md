@@ -2,7 +2,7 @@ Sets a bit (left-shift method).
 
 ```javascript
 bit.set(x, i, [f]);
-// x: an integer
+// x: an int32
 // i: bit index
 // f: bit value (1)
 ```

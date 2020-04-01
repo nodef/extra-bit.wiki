@@ -2,7 +2,7 @@ Sets bits as per mask ([not method]).
 
 ```javascript
 bit.setAs(x, m, [f]);
-// x: an integer
+// x: an int32
 // m: bit mask
 // f: bit value (1)
 ```

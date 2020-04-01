@@ -1,8 +1,8 @@
 Swaps bit sequences ([xor method]).
 
 ```javascript
-bit.swap(x, i, j, n);
-// x: an integer
+bit.swap(x, i, j, [n]);
+// x: an int32
 // i: first bit index
 // j: second bit index
 // n: bit width (1)
