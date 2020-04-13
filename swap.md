@@ -28,3 +28,4 @@ bit.swap(0x4AAB, 8, 0, 8);
 [:running:]: https://npm.runkit.com/@extra-bit/swap
 [:package:]: https://www.npmjs.com/package/@extra-bit/swap
 [:moon:]: https://www.npmjs.com/package/@extra-bit/swap.min
+[:vhs:]: https://asciinema.org/a/319612
