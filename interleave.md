@@ -1,4 +1,4 @@
-Interleaves bits of two int16s ([binary magic method]).
+Interleaves bits of two int16s.
 
 ```javascript
 bit.interleave(x, y);
@@ -22,6 +22,4 @@ bit.interleave(0x1234, 0x4321);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[binary magic method]: http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN
+- [Binary magic method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)

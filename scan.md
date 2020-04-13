@@ -1,4 +1,4 @@
-Gets index of first set bit from LSB ([mod37 method]).
+Gets index of first set bit from LSB.
 
 ```javascript
 bit.scan(x);
@@ -20,6 +20,4 @@ bit.scan(64);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[mod37 method]: http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup
+- [Mod37 method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup)

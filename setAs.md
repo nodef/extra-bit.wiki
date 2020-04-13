@@ -1,4 +1,4 @@
-Sets bits as per mask ([not method]).
+Sets bits as per mask.
 
 ```javascript
 bit.setAs(x, m, [f]);
@@ -22,6 +22,4 @@ bit.setAs(0x1234, 0x430, 1);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[not method]: http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching
+- [Not method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)

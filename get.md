@@ -1,4 +1,4 @@
-Gets a bit (right-shift method).
+Gets a bit.
 
 ```javascript
 bit.get(x, i);
@@ -21,4 +21,4 @@ bit.get(6, 2);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)

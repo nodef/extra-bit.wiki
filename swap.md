@@ -1,4 +1,4 @@
-Swaps bit sequences ([xor method]).
+Swaps bit sequences.
 
 ```javascript
 bit.swap(x, i, j, [n]);
@@ -23,6 +23,4 @@ bit.swap(0x4AAB, 8, 0, 8);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[xor method]: http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR
+- [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR)

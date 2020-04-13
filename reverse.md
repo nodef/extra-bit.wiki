@@ -1,4 +1,4 @@
-Reverses all bits ([parallel method]).
+Reverses all bits.
 
 ```javascript
 bit.reverse(x);
@@ -20,6 +20,4 @@ bit.reverse(0x1234);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[parallel method]: http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel
+- [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)

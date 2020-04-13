@@ -1,4 +1,4 @@
-Gets index of first set bit from MSB ([DeBruijn method]).
+Gets index of first set bit from MSB.
 
 ```javascript
 bit.scanReverse(x);
@@ -20,6 +20,4 @@ bit.scanReverse(1);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[DeBruijn method]: https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn
+- [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)

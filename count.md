@@ -1,4 +1,4 @@
-Counts bits set ([parallel method]).
+Counts bits set.
 
 ```javascript
 bit.count(x);
@@ -20,6 +20,4 @@ bit.count(63);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[parallel method]: http://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetParallel
+- [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetParallel)

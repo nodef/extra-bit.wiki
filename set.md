@@ -1,4 +1,4 @@
-Sets a bit (left-shift method).
+Sets a bit.
 
 ```javascript
 bit.set(x, i, [f]);
@@ -22,4 +22,4 @@ bit.set(6, 2, 0);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)

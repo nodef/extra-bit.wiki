@@ -1,4 +1,4 @@
-Merges bits as per mask ([xor method]).
+Merges bits as per mask ([]).
 
 ```javascript
 bit.merge(x, y, m);
@@ -22,6 +22,4 @@ bit.merge(0xAAAA, 0xBBBB, 0x3333);
 
 ### references
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
-
-[xor method]: http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge
+- [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge)
