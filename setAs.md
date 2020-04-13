@@ -1,4 +1,4 @@
-Sets bits as per mask.
+Sets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.setAs(x, m, [f]);
@@ -23,3 +23,8 @@ bit.setAs(0x1234, 0x430, 1);
 ### references
 
 - [Not method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)
+
+[:running:]: https://npm.runkit.com/@extra-bit/set-as
+[:vhs:]: https://asciinema.org/a/319600
+[:package:]: https://www.npmjs.com/package/@extra-bit/set-as
+[:moon:]: https://www.npmjs.com/package/@extra-bit/set-as.min

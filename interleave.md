@@ -1,4 +1,4 @@
-Interleaves bits of two int16s.
+Interleaves bits of two int16s. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.interleave(x, y);
@@ -23,3 +23,8 @@ bit.interleave(0x1234, 0x4321);
 ### references
 
 - [Binary magic method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)
+
+[:running:]: https://npm.runkit.com/@extra-bit/interleave
+[:vhs:]: https://asciinema.org/a/319593
+[:package:]: https://www.npmjs.com/package/@extra-bit/interleave
+[:moon:]: https://www.npmjs.com/package/@extra-bit/interleave.min

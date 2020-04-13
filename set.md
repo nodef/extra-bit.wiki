@@ -1,4 +1,4 @@
-Sets a bit.
+Sets a bit. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.set(x, i, [f]);
@@ -23,3 +23,8 @@ bit.set(6, 2, 0);
 ### references
 
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+
+[:running:]: https://npm.runkit.com/@extra-bit/set
+[:vhs:]: https://asciinema.org/a/319599
+[:package:]: https://www.npmjs.com/package/@extra-bit/set
+[:moon:]: https://www.npmjs.com/package/@extra-bit/set.min

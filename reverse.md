@@ -1,4 +1,4 @@
-Reverses all bits.
+Reverses all bits. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.reverse(x);
@@ -21,3 +21,8 @@ bit.reverse(0x1234);
 ### references
 
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)
+
+[:running:]: https://npm.runkit.com/@extra-bit/reverse
+[:vhs:]: https://asciinema.org/a/319596
+[:package:]: https://www.npmjs.com/package/@extra-bit/reverse
+[:moon:]: https://www.npmjs.com/package/@extra-bit/reverse.min

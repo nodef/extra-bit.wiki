@@ -1,4 +1,4 @@
-[Sign extends] [variable bit-width integer].
+[Sign extends] [variable bit-width integer]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.signExtend(x, n);
@@ -26,3 +26,7 @@ bit.signExtend(4, 3);
 
 [Sign extends]: https://en.wikipedia.org/wiki/Sign_extension
 [variable bit-width integer]: https://en.wikipedia.org/wiki/Variable-length_quantity
+[:running:]: https://npm.runkit.com/@extra-bit/sign-extend
+[:vhs:]: https://asciinema.org/a/319601
+[:package:]: https://www.npmjs.com/package/@extra-bit/sign-extend
+[:moon:]: https://www.npmjs.com/package/@extra-bit/sign-extend.min

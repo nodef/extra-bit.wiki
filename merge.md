@@ -1,4 +1,4 @@
-Merges bits as per mask ([]).
+Merges bits as per mask. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.merge(x, y, m);
@@ -23,3 +23,8 @@ bit.merge(0xAAAA, 0xBBBB, 0x3333);
 ### references
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge)
+
+[:running:]: https://npm.runkit.com/@extra-bit/merge
+[:vhs:]: https://asciinema.org/a/319594
+[:package:]: https://www.npmjs.com/package/@extra-bit/merge
+[:moon:]: https://www.npmjs.com/package/@extra-bit/merge.min

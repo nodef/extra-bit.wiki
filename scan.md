@@ -1,4 +1,4 @@
-Gets index of first set bit from LSB.
+Gets index of first set bit from LSB. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.scan(x);
@@ -21,3 +21,8 @@ bit.scan(64);
 ### references
 
 - [Mod37 method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup)
+
+[:running:]: https://npm.runkit.com/@extra-bit/scan
+[:vhs:]: https://asciinema.org/a/319597
+[:package:]: https://www.npmjs.com/package/@extra-bit/scan
+[:moon:]: https://www.npmjs.com/package/@extra-bit/scan.min

@@ -1,4 +1,4 @@
-Counts bits set.
+Counts bits set. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.count(x);
@@ -21,3 +21,8 @@ bit.count(63);
 ### references
 
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetParallel)
+
+[:running:]: https://npm.runkit.com/@extra-bit/count
+[:vhs:]: https://asciinema.org/a/319591
+[:package:]: https://www.npmjs.com/package/@extra-bit/count
+[:moon:]: https://www.npmjs.com/package/@extra-bit/count.min

@@ -1,4 +1,4 @@
-Swaps bit sequences.
+Swaps bit sequences. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.swap(x, i, j, [n]);
@@ -24,3 +24,8 @@ bit.swap(0x4AAB, 8, 0, 8);
 ### references
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR)
+
+[:running:]: https://npm.runkit.com/@extra-bit/swap
+[:vhs:]: https://asciinema.org/a/319602
+[:package:]: https://www.npmjs.com/package/@extra-bit/swap
+[:moon:]: https://www.npmjs.com/package/@extra-bit/swap.min

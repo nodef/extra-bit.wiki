@@ -1,4 +1,4 @@
-Gets index of first set bit from MSB.
+Gets index of first set bit from MSB. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.scanReverse(x);
@@ -21,3 +21,8 @@ bit.scanReverse(1);
 ### references
 
 - [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
+
+[:running:]: https://npm.runkit.com/@extra-bit/scan-reverse
+[:vhs:]: https://asciinema.org/a/319598
+[:package:]: https://www.npmjs.com/package/@extra-bit/scan-reverse
+[:moon:]: https://www.npmjs.com/package/@extra-bit/scan-reverse.min

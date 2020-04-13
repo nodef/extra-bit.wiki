@@ -1,4 +1,4 @@
-Gets n-bit [parity].
+Gets n-bit [parity]. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.parity(x, [n]);
@@ -27,3 +27,7 @@ bit.parity(63, 4);
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 
 [parity]: https://en.wikipedia.org/wiki/Parity_bit
+[:running:]: https://npm.runkit.com/@extra-bit/parity
+[:vhs:]: https://asciinema.org/a/319595
+[:package:]: https://www.npmjs.com/package/@extra-bit/parity
+[:moon:]: https://www.npmjs.com/package/@extra-bit/parity.min

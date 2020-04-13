@@ -1,4 +1,4 @@
-Gets a bit.
+Gets a bit. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 bit.get(x, i);
@@ -22,3 +22,8 @@ bit.get(6, 2);
 ### references
 
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+
+[:running:]: https://npm.runkit.com/@extra-bit/get
+[:vhs:]: https://asciinema.org/a/319592
+[:package:]: https://www.npmjs.com/package/@extra-bit/get
+[:moon:]: https://www.npmjs.com/package/@extra-bit/get.min
