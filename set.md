@@ -1,4 +1,4 @@
-Sets a bit. [:running:] [:vhs:] [:package:] [:moon:]
+Sets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.set(x, i, [f]);
@@ -28,3 +28,4 @@ bit.set(6, 2, 0);
 [:vhs:]: https://asciinema.org/a/319599
 [:package:]: https://www.npmjs.com/package/@extra-bit/set
 [:moon:]: https://www.npmjs.com/package/@extra-bit/set.min
+[:ledger:]: https://unpkg.com/@extra-bit/set/

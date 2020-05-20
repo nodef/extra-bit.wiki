@@ -1,4 +1,4 @@
-Gets index of first set bit from MSB. [:running:] [:vhs:] [:package:] [:moon:]
+Gets index of first set bit from MSB. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.scanReverse(x);
@@ -26,3 +26,4 @@ bit.scanReverse(1);
 [:vhs:]: https://asciinema.org/a/319598
 [:package:]: https://www.npmjs.com/package/@extra-bit/scan-reverse
 [:moon:]: https://www.npmjs.com/package/@extra-bit/scan-reverse.min
+[:ledger:]: https://unpkg.com/@extra-bit/scan-reverse/

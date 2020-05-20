@@ -1,4 +1,4 @@
-Counts bits set. [:running:] [:vhs:] [:package:] [:moon:]
+Counts bits set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.count(x);
@@ -26,3 +26,4 @@ bit.count(63);
 [:vhs:]: https://asciinema.org/a/319591
 [:package:]: https://www.npmjs.com/package/@extra-bit/count
 [:moon:]: https://www.npmjs.com/package/@extra-bit/count.min
+[:ledger:]: https://unpkg.com/@extra-bit/count/

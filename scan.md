@@ -1,4 +1,4 @@
-Gets index of first set bit from LSB. [:running:] [:vhs:] [:package:] [:moon:]
+Gets index of first set bit from LSB. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.scan(x);
@@ -26,3 +26,4 @@ bit.scan(64);
 [:vhs:]: https://asciinema.org/a/319597
 [:package:]: https://www.npmjs.com/package/@extra-bit/scan
 [:moon:]: https://www.npmjs.com/package/@extra-bit/scan.min
+[:ledger:]: https://unpkg.com/@extra-bit/scan/

@@ -1,4 +1,4 @@
-Swaps bit sequences. [:running:] [:vhs:] [:package:] [:moon:]
+Swaps bit sequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.swap(x, i, j, [n]);
@@ -29,3 +29,4 @@ bit.swap(0x4AAB, 8, 0, 8);
 [:package:]: https://www.npmjs.com/package/@extra-bit/swap
 [:moon:]: https://www.npmjs.com/package/@extra-bit/swap.min
 [:vhs:]: https://asciinema.org/a/319612
+[:ledger:]: https://unpkg.com/@extra-bit/swap/

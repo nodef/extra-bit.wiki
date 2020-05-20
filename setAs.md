@@ -1,4 +1,4 @@
-Sets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:]
+Sets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.setAs(x, m, [f]);
@@ -28,3 +28,4 @@ bit.setAs(0x1234, 0x430, 1);
 [:vhs:]: https://asciinema.org/a/319600
 [:package:]: https://www.npmjs.com/package/@extra-bit/set-as
 [:moon:]: https://www.npmjs.com/package/@extra-bit/set-as.min
+[:ledger:]: https://unpkg.com/@extra-bit/set-as/

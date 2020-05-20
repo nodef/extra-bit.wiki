@@ -1,4 +1,4 @@
-Merges bits as per mask. [:running:] [:vhs:] [:package:] [:moon:]
+Merges bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.merge(x, y, m);
@@ -28,3 +28,4 @@ bit.merge(0xAAAA, 0xBBBB, 0x3333);
 [:vhs:]: https://asciinema.org/a/319594
 [:package:]: https://www.npmjs.com/package/@extra-bit/merge
 [:moon:]: https://www.npmjs.com/package/@extra-bit/merge.min
+[:ledger:]: https://unpkg.com/@extra-bit/merge/

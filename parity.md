@@ -1,4 +1,4 @@
-Gets n-bit [parity]. [:running:] [:vhs:] [:package:] [:moon:]
+Gets n-bit [parity]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.parity(x, [n]);
@@ -31,3 +31,4 @@ bit.parity(63, 4);
 [:vhs:]: https://asciinema.org/a/319595
 [:package:]: https://www.npmjs.com/package/@extra-bit/parity
 [:moon:]: https://www.npmjs.com/package/@extra-bit/parity.min
+[:ledger:]: https://unpkg.com/@extra-bit/parity/

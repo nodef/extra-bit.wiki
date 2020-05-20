@@ -1,4 +1,4 @@
-Reverses all bits. [:running:] [:vhs:] [:package:] [:moon:]
+Reverses all bits. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 bit.reverse(x);
@@ -26,3 +26,4 @@ bit.reverse(0x1234);
 [:vhs:]: https://asciinema.org/a/319596
 [:package:]: https://www.npmjs.com/package/@extra-bit/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-bit/reverse.min
+[:ledger:]: https://unpkg.com/@extra-bit/reverse/
