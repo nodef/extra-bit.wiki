@@ -28,3 +28,5 @@ bit.reverse(0x1234);
 [:package:]: https://www.npmjs.com/package/@extra-bit/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-bit/reverse.min
 [:ledger:]: https://unpkg.com/@extra-bit/reverse/
+[rotate]: https://github.com/nodef/extra-bit/wiki/rotate
+[reverse]: https://github.com/nodef/extra-bit/wiki/reverse

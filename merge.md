@@ -30,3 +30,5 @@ bit.merge(0xAAAA, 0xBBBB, 0x3333);
 [:package:]: https://www.npmjs.com/package/@extra-bit/merge
 [:moon:]: https://www.npmjs.com/package/@extra-bit/merge.min
 [:ledger:]: https://unpkg.com/@extra-bit/merge/
+[merge]: https://github.com/nodef/extra-bit/wiki/merge
+[interleave]: https://github.com/nodef/extra-bit/wiki/interleave

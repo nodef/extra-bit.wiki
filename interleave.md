@@ -30,3 +30,5 @@ bit.interleave(0x1234, 0x4321);
 [:package:]: https://www.npmjs.com/package/@extra-bit/interleave
 [:moon:]: https://www.npmjs.com/package/@extra-bit/interleave.min
 [:ledger:]: https://unpkg.com/@extra-bit/interleave/
+[merge]: https://github.com/nodef/extra-bit/wiki/merge
+[interleave]: https://github.com/nodef/extra-bit/wiki/interleave

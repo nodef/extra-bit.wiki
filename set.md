@@ -31,3 +31,7 @@ bit.set(6, 2, 0);
 [:package:]: https://www.npmjs.com/package/@extra-bit/set
 [:moon:]: https://www.npmjs.com/package/@extra-bit/set.min
 [:ledger:]: https://unpkg.com/@extra-bit/set/
+[set]: https://github.com/nodef/extra-bit/wiki/set
+[setAs]: https://github.com/nodef/extra-bit/wiki/setAs
+[get]: https://github.com/nodef/extra-bit/wiki/get
+[toggle]: https://github.com/nodef/extra-bit/wiki/toggle

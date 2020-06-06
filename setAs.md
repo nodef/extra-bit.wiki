@@ -31,3 +31,7 @@ bit.setAs(0x1234, 0x430, 1);
 [:package:]: https://www.npmjs.com/package/@extra-bit/set-as
 [:moon:]: https://www.npmjs.com/package/@extra-bit/set-as.min
 [:ledger:]: https://unpkg.com/@extra-bit/set-as/
+[set]: https://github.com/nodef/extra-bit/wiki/set
+[setAs]: https://github.com/nodef/extra-bit/wiki/setAs
+[get]: https://github.com/nodef/extra-bit/wiki/get
+[toggle]: https://github.com/nodef/extra-bit/wiki/toggle

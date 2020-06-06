@@ -31,3 +31,5 @@ bit.count(63);
 [:package:]: https://www.npmjs.com/package/@extra-bit/count
 [:moon:]: https://www.npmjs.com/package/@extra-bit/count.min
 [:ledger:]: https://unpkg.com/@extra-bit/count/
+[count]: https://github.com/nodef/extra-bit/wiki/count
+[parity]: https://github.com/nodef/extra-bit/wiki/parity

@@ -31,3 +31,7 @@ bit.get(6, 2);
 [:package:]: https://www.npmjs.com/package/@extra-bit/get
 [:moon:]: https://www.npmjs.com/package/@extra-bit/get.min
 [:ledger:]: https://unpkg.com/@extra-bit/get/
+[get]: https://github.com/nodef/extra-bit/wiki/get
+[getAs]: https://github.com/nodef/extra-bit/wiki/getAs
+[set]: https://github.com/nodef/extra-bit/wiki/set
+[toggle]: https://github.com/nodef/extra-bit/wiki/toggle

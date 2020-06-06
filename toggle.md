@@ -32,3 +32,7 @@ bit.toggle(6, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-bit/toggle.min
 [:ledger:]: https://unpkg.com/@extra-bit/toggle/
 [:vhs:]: https://asciinema.org/a/337102
+[toggle]: https://github.com/nodef/extra-bit/wiki/toggle
+[toggleAs]: https://github.com/nodef/extra-bit/wiki/toggleAs
+[get]: https://github.com/nodef/extra-bit/wiki/get
+[set]: https://github.com/nodef/extra-bit/wiki/set

@@ -29,3 +29,5 @@ bit.scan(64);
 [:package:]: https://www.npmjs.com/package/@extra-bit/scan
 [:moon:]: https://www.npmjs.com/package/@extra-bit/scan.min
 [:ledger:]: https://unpkg.com/@extra-bit/scan/
+[scan]: https://github.com/nodef/extra-bit/wiki/scan
+[scanReverse]: https://github.com/nodef/extra-bit/wiki/scanReverse

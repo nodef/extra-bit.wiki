@@ -33,3 +33,4 @@ bit.parity(63, 4);
 [:package:]: https://www.npmjs.com/package/@extra-bit/parity
 [:moon:]: https://www.npmjs.com/package/@extra-bit/parity.min
 [:ledger:]: https://unpkg.com/@extra-bit/parity/
+[count]: https://github.com/nodef/extra-bit/wiki/count

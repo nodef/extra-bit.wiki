@@ -31,3 +31,7 @@ bit.getAs(6, 5);
 [:moon:]: https://www.npmjs.com/package/@extra-bit/get-as.min
 [:ledger:]: https://unpkg.com/@extra-bit/get-as/
 [:vhs:]: https://asciinema.org/a/337106
+[get]: https://github.com/nodef/extra-bit/wiki/get
+[getAs]: https://github.com/nodef/extra-bit/wiki/getAs
+[set]: https://github.com/nodef/extra-bit/wiki/set
+[toggle]: https://github.com/nodef/extra-bit/wiki/toggle
