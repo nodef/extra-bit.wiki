@@ -24,7 +24,6 @@ bit.getAs(6, 5);
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:vhs:]: https://asciinema.org/a/319592
 [:running:]: https://npm.runkit.com/@extra-bit/get-as
 [:package:]: https://www.npmjs.com/package/@extra-bit/get-as
 [:moon:]: https://www.npmjs.com/package/@extra-bit/get-as.min
