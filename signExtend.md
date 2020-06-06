@@ -10,13 +10,13 @@ bit.signExtend(x, [w]);
 const bit = require('extra-bit');
 
 bit.signExtend(15, 4);
-// -1
+// -1 (1111 => -1)
 
 bit.signExtend(3, 3);
-// 3
+// 3  (011 => 3)
 
 bit.signExtend(4, 3);
-// -4
+// -4 (100 => -4)
 ```
 
 ### references

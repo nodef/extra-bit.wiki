@@ -27,3 +27,4 @@ bit.toggle(6, 2);
 [:package:]: https://www.npmjs.com/package/@extra-bit/toggle
 [:moon:]: https://www.npmjs.com/package/@extra-bit/toggle.min
 [:ledger:]: https://unpkg.com/@extra-bit/toggle/
+[:vhs:]: https://asciinema.org/a/337102
