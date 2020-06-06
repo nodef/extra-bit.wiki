@@ -22,6 +22,7 @@ bit.get(6, 2);
 ### references
 
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+- [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
 [:running:]: https://npm.runkit.com/@extra-bit/get
 [:vhs:]: https://asciinema.org/a/319592

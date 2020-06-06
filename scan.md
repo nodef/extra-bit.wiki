@@ -21,6 +21,7 @@ bit.scan(64);
 ### references
 
 - [Mod37 method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup)
+- [count-trailing-zeros: @mikolalysenko](https://www.npmjs.com/package/count-trailing-zeros)
 
 [:running:]: https://npm.runkit.com/@extra-bit/scan
 [:vhs:]: https://asciinema.org/a/319597
