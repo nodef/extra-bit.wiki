@@ -9,13 +9,13 @@ bit.reverse(x);
 const bit = require('extra-bit');
 
 bit.reverse(0xFFFF0000);
-// 65535 (0xFFFF0000 => 0x0000FFFF)
+// 65535 (0x0000FFFF)
 
 bit.reverse(0x00AABBCC);
-// 870143232 (0x00AABBCC => 0x33DD5500)
+// 870143232 (0x33DD5500)
 
 bit.reverse(0x1234);
-// 742916096 (0x00001234 => 0x2C480000)
+// 742916096 (0x2C480000)
 ```
 
 ### references

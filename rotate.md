@@ -23,7 +23,6 @@ bit.rotate(0x11112222, -4);
 - [Implementing circular shifts: Circular shift](https://en.wikipedia.org/wiki/Circular_shift#Implementing_circular_shifts)
 - [Rotate: Bitwise operation](https://en.wikipedia.org/wiki/Bitwise_operation#Rotate)
 
-[:vhs:]: https://asciinema.org/a/319596
 [:running:]: https://npm.runkit.com/@extra-bit/rotate
 [:package:]: https://www.npmjs.com/package/@extra-bit/rotate
 [:moon:]: https://www.npmjs.com/package/@extra-bit/rotate.min
