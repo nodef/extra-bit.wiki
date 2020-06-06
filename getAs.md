@@ -1,9 +1,9 @@
-Gets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-bit.get(x, i);
+bit.getAs(x, m);
 // x: an int32
-// i: bit index
+// m: bit mask
 ```
 
 ```javascript
@@ -24,8 +24,8 @@ bit.get(6, 2);
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:running:]: https://npm.runkit.com/@extra-bit/get
 [:vhs:]: https://asciinema.org/a/319592
-[:package:]: https://www.npmjs.com/package/@extra-bit/get
-[:moon:]: https://www.npmjs.com/package/@extra-bit/get.min
-[:ledger:]: https://unpkg.com/@extra-bit/get/
+[:running:]: https://npm.runkit.com/@extra-bit/get-as
+[:package:]: https://www.npmjs.com/package/@extra-bit/get-as
+[:moon:]: https://www.npmjs.com/package/@extra-bit/get-as.min
+[:ledger:]: https://unpkg.com/@extra-bit/get-as/
