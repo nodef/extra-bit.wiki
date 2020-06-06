@@ -26,6 +26,7 @@ bit.parity(63, 4);
 ### references
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [parity]: https://en.wikipedia.org/wiki/Parity_bit
 [:running:]: https://npm.runkit.com/@extra-bit/parity

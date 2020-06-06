@@ -22,6 +22,7 @@ bit.reverse(0x1234);
 ### references
 
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [:running:]: https://npm.runkit.com/@extra-bit/reverse
 [:vhs:]: https://asciinema.org/a/319596

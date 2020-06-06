@@ -24,6 +24,7 @@ bit.interleave(0x1234, 0x4321);
 ### references
 
 - [Binary magic method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [:running:]: https://npm.runkit.com/@extra-bit/interleave
 [:vhs:]: https://asciinema.org/a/319593
