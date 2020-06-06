@@ -1,10 +1,9 @@
 [Sign extends] [variable bit-width integer]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-bit.signExtend(x, n);
+bit.signExtend(x, [w]);
 // x: variable bit-width integer
-// n: bit width
-// --> int32
+// w: bit width (32)
 ```
 
 ```javascript
