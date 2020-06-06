@@ -21,7 +21,9 @@ bit.toggle(6, 2);
 
 ### references
 
-- [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+- [codezilla: @Asiatik](https://github.com/Asiatik/codezilla/blob/master/Bit%20Algorithms/Toggle%20Bits/C%2B%2B/toggle_bits.cpp)
+- [Toggling k-th bit of a number: @GeeksforGeeks](https://www.geeksforgeeks.org/toggling-k-th-bit-number/)
+- [How do you set, clear, and toggle a single bit?](https://stackoverflow.com/a/47990/1413259)
 
 [:running:]: https://npm.runkit.com/@extra-bit/toggle
 [:package:]: https://www.npmjs.com/package/@extra-bit/toggle
