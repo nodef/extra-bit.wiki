@@ -9,14 +9,14 @@ bit.toggle(x, i);
 ```javascript
 const bit = require('extra-bit');
 
-bit.set(6, 0, 1);
-// 7 (110,0,1 => 111)
+bit.toggle(6, 0);
+// 7 (110,0 => 111)
 
-bit.set(6, 2, 1);
-// 6 (110,2,1 => 110)
+bit.toggle(6, 1);
+// 4 (110,1 => 100)
 
-bit.set(6, 2, 0);
-// 2 (110,2,0 => 010)
+bit.toggle(6, 2);
+// 2 (110,2 => 010)
 ```
 
 ### references
