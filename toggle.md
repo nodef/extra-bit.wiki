@@ -23,7 +23,6 @@ bit.toggle(6, 2);
 
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 
-[:vhs:]: https://asciinema.org/a/319599
 [:running:]: https://npm.runkit.com/@extra-bit/toggle
 [:package:]: https://www.npmjs.com/package/@extra-bit/toggle
 [:moon:]: https://www.npmjs.com/package/@extra-bit/toggle.min

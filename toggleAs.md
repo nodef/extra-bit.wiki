@@ -23,7 +23,6 @@ bit.toggleAs(6, 3);
 
 - [Not method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)
 
-[:vhs:]: https://asciinema.org/a/319600
 [:running:]: https://npm.runkit.com/@extra-bit/toggle-as
 [:package:]: https://www.npmjs.com/package/@extra-bit/toggle-as
 [:moon:]: https://www.npmjs.com/package/@extra-bit/toggle-as.min
