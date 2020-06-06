@@ -28,3 +28,4 @@ bit.getAs(6, 5);
 [:package:]: https://www.npmjs.com/package/@extra-bit/get-as
 [:moon:]: https://www.npmjs.com/package/@extra-bit/get-as.min
 [:ledger:]: https://unpkg.com/@extra-bit/get-as/
+[:vhs:]: https://asciinema.org/a/337106
