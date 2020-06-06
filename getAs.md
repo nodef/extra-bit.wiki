@@ -9,14 +9,14 @@ bit.getAs(x, m);
 ```javascript
 const bit = require('extra-bit');
 
-bit.get(6, 0);
-// 0 (110,0 => 0)
+bit.getAs(6, 4);
+// 0 (110,100 => 100)
 
-bit.get(6, 1);
-// 1 (110,1 => 1)
+bit.getAs(6, 7);
+// 1 (110,111 => 110)
 
-bit.get(6, 2);
-// 1 (110,2 => 1)
+bit.getAs(6, 5);
+// 1 (110,101 => 100)
 ```
 
 ### references
