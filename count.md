@@ -21,6 +21,9 @@ bit.count(63);
 ### references
 
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetParallel)
+- [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
+- [count-bits: @DenQ](https://www.npmjs.com/package/count-bits)
+- [popcnt32: @emilbayes](https://www.npmjs.com/package/popcnt32)
 
 [:running:]: https://npm.runkit.com/@extra-bit/count
 [:vhs:]: https://asciinema.org/a/319591
