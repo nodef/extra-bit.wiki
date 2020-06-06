@@ -25,6 +25,7 @@ bit.set(6, 2, 0);
 ### references
 
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+- [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
 [:running:]: https://npm.runkit.com/@extra-bit/set
 [:vhs:]: https://asciinema.org/a/319599

@@ -25,6 +25,7 @@ bit.setAs(0x1234, 0x430, 1);
 ### references
 
 - [Not method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)
+- [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
 [:running:]: https://npm.runkit.com/@extra-bit/set-as
 [:vhs:]: https://asciinema.org/a/319600
