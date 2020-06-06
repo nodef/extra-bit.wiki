@@ -1,4 +1,5 @@
 Merges bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [merge], [interleave].
 
 ```javascript
 bit.merge(x, y, m);

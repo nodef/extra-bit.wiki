@@ -1,4 +1,6 @@
 Gets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [get], [getAs].<br>
+> Similar: [get], [set], [toggle].
 
 ```javascript
 bit.get(x, i);

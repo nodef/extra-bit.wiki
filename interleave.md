@@ -1,4 +1,5 @@
 Interleaves bits of two int16s. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [merge], [interleave].
 
 ```javascript
 bit.interleave(x, y);

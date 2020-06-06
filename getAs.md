@@ -1,4 +1,6 @@
 Gets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [get], [getAs].<br>
+> Similar: [get], [set], [toggle].
 
 ```javascript
 bit.getAs(x, m);

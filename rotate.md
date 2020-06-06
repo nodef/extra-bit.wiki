@@ -1,4 +1,5 @@
 Rotates bits. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [rotate], [reverse].
 
 ```javascript
 bit.rotate(x, [n]);

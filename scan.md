@@ -1,4 +1,5 @@
 Gets index of first set bit from LSB. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [scan], [scanReverse].
 
 ```javascript
 bit.scan(x);
