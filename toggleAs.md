@@ -1,10 +1,9 @@
-Sets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Toggles bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-bit.setAs(x, m, [f]);
+bit.toggleAs(x, m);
 // x: an int32
 // m: bit mask
-// f: bit value (1)
 ```
 
 ```javascript
@@ -29,3 +28,7 @@ bit.setAs(0x1234, 0x430, 1);
 [:package:]: https://www.npmjs.com/package/@extra-bit/set-as
 [:moon:]: https://www.npmjs.com/package/@extra-bit/set-as.min
 [:ledger:]: https://unpkg.com/@extra-bit/set-as/
+[:running:]: https://npm.runkit.com/@extra-bit/toggle-as
+[:package:]: https://www.npmjs.com/package/@extra-bit/toggle-as
+[:moon:]: https://www.npmjs.com/package/@extra-bit/toggle-as.min
+[:ledger:]: https://unpkg.com/@extra-bit/toggle-as/

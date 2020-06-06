@@ -1,10 +1,9 @@
-Sets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Toggles a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-bit.set(x, i, [f]);
+bit.toggle(x, i);
 // x: an int32
 // i: bit index
-// f: bit value (1)
 ```
 
 ```javascript
@@ -29,3 +28,7 @@ bit.set(6, 2, 0);
 [:package:]: https://www.npmjs.com/package/@extra-bit/set
 [:moon:]: https://www.npmjs.com/package/@extra-bit/set.min
 [:ledger:]: https://unpkg.com/@extra-bit/set/
+[:running:]: https://npm.runkit.com/@extra-bit/toggle
+[:package:]: https://www.npmjs.com/package/@extra-bit/toggle
+[:moon:]: https://www.npmjs.com/package/@extra-bit/toggle.min
+[:ledger:]: https://unpkg.com/@extra-bit/toggle/

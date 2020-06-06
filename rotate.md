@@ -27,3 +27,4 @@ bit.rotate(0x11112222, -4);
 [:package:]: https://www.npmjs.com/package/@extra-bit/rotate
 [:moon:]: https://www.npmjs.com/package/@extra-bit/rotate.min
 [:ledger:]: https://unpkg.com/@extra-bit/rotate/
+[:vhs:]: https://asciinema.org/a/337097
