@@ -8,7 +8,7 @@ bit.count(x);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.count(7);
 // 3 (111 => 3)

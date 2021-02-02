@@ -8,7 +8,7 @@ bit.scan(x);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.scan(7);
 // 0 (111 => 0)

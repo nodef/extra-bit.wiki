@@ -9,7 +9,7 @@ bit.swap(x, i, j, [n]);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.swap(6, 1, 0);
 // 5 (110 => 101)

@@ -10,7 +10,7 @@ bit.interleave(x, y);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.interleave(0x0000, 0xFFFF);
 // 1431655765 (0x55555555)

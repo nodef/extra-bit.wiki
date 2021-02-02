@@ -10,7 +10,7 @@ bit.toggle(x, i);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.toggle(6, 0);
 // 7 (110,0 => 111)

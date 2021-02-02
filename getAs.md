@@ -10,7 +10,7 @@ bit.getAs(x, m);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.getAs(6, 4);
 // 4 (110,100 => 100)

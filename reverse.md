@@ -8,7 +8,7 @@ bit.reverse(x);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.reverse(0xFFFF0000);
 // 65535 (0x0000FFFF)

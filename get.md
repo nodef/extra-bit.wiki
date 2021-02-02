@@ -10,7 +10,7 @@ bit.get(x, i);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.get(6, 0);
 // 0 (110,0 => 0)

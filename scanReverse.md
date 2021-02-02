@@ -8,7 +8,7 @@ bit.scanReverse(x);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.scanReverse(13);
 // 13 (1101 => 3)

@@ -9,7 +9,7 @@ bit.parity(x, [n]);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.parity(7);
 // 1 (1,1,1 => 1)

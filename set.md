@@ -11,7 +11,7 @@ bit.set(x, i, [f]);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.set(6, 0, 1);
 // 7 (110,0,1 => 111)

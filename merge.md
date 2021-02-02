@@ -10,7 +10,7 @@ bit.merge(x, y, m);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.merge(0x12, 0x24, 0x0F);
 // 20 (0x14)

@@ -7,7 +7,7 @@ bit.signExtend(x, [w]);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.signExtend(15, 4);
 // -1 (1111 => -1)

@@ -9,7 +9,7 @@ bit.rotate(x, [n]);
 ```
 
 ```javascript
-const bit = require('extra-bit');
+const bit = require("extra-bit");
 
 bit.rotate(0x11112222, 4);
 // 286401057 (0x11122221)
