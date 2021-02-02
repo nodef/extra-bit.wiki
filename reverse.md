@@ -2,6 +2,8 @@ Reverses all bits. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [rotate], [reverse].
 
+<br>
+
 ```javascript
 bit.reverse(x);
 // x: an int32
@@ -20,7 +22,11 @@ bit.reverse(0x1234);
 // 742916096 (0x2C480000)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

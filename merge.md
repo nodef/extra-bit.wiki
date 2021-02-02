@@ -2,6 +2,8 @@ Merges bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [merge], [interleave].
 
+<br>
+
 ```javascript
 bit.merge(x, y, m);
 // x: first int32
@@ -22,7 +24,11 @@ bit.merge(0xAAAA, 0xBBBB, 0x3333);
 // 48059 (0xBBBB)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge)
 

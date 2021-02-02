@@ -3,6 +3,8 @@ Sets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```javascript
 bit.setAs(x, m, [f]);
 // x: an int32
@@ -23,7 +25,11 @@ bit.setAs(0x1234, 0x430, 1);
 // 5684 (0x1234 set 0x430 => 0x1634)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Not method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)

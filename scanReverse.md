@@ -2,6 +2,8 @@ Gets index of first set bit from MSB. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Alternatives: [scan], [scanReverse].
 
+<br>
+
 ```javascript
 bit.scanReverse(x);
 // x: an int32
@@ -20,7 +22,11 @@ bit.scanReverse(1);
 // 0 (1 => 0)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
 

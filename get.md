@@ -3,6 +3,8 @@ Gets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```javascript
 bit.get(x, i);
 // x: an int32
@@ -22,7 +24,11 @@ bit.get(6, 2);
 // 1 (110,2 => 1)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)

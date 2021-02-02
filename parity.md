@@ -2,6 +2,8 @@ Gets n-bit [parity]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [count], [parity].
 
+<br>
+
 ```javascript
 bit.parity(x, [n]);
 // x: an int32
@@ -24,7 +26,11 @@ bit.parity(63, 4);
 // 12 (11,1111 => 1100)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

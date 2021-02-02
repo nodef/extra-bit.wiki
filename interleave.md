@@ -2,6 +2,8 @@ Interleaves bits of two int16s. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 
 > Similar: [merge], [interleave].
 
+<br>
+
 ```javascript
 bit.interleave(x, y);
 // x: first int16
@@ -22,7 +24,11 @@ bit.interleave(0x1234, 0x4321);
 // 302845473 (0x120D0E21)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Binary magic method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

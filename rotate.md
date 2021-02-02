@@ -2,6 +2,8 @@ Rotates bits. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [rotate], [reverse].
 
+<br>
+
 ```javascript
 bit.rotate(x, [n]);
 // x: an int32
@@ -18,7 +20,11 @@ bit.rotate(0x11112222, -4);
 // 554766882 (0x21111222)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [codezilla: @Asiatik](https://github.com/Asiatik/codezilla/blob/master/Bit%20Algorithms/Rotate%20Bits/C%2B%2B/rotate_bits.cpp)
 - [Rotate bits of an integer: GeeksforGeeks](https://www.geeksforgeeks.org/rotate-bits-of-an-integer/)

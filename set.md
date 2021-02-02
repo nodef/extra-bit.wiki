@@ -3,6 +3,8 @@ Sets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```javascript
 bit.set(x, i, [f]);
 // x: an int32
@@ -23,7 +25,11 @@ bit.set(6, 2, 0);
 // 2 (110,2,0 => 010)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)

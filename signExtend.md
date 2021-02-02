@@ -1,5 +1,7 @@
 [Sign extends] [variable bit-width integer]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 bit.signExtend(x, [w]);
 // x: variable bit-width integer
@@ -19,7 +21,11 @@ bit.signExtend(4, 3);
 // -4 (100 => -4)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 

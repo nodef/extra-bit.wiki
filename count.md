@@ -2,6 +2,8 @@ Counts bits set. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [count], [parity].
 
+<br>
+
 ```javascript
 bit.count(x);
 // x: an int32
@@ -20,7 +22,11 @@ bit.count(63);
 // 6 (111111 => 6)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#CountBitsSetParallel)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

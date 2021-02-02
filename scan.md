@@ -2,6 +2,8 @@ Gets index of first set bit from LSB. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Alternatives: [scan], [scanReverse].
 
+<br>
+
 ```javascript
 bit.scan(x);
 // x: an int32
@@ -20,7 +22,11 @@ bit.scan(64);
 // 6 (1000000 => 6)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Mod37 method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)

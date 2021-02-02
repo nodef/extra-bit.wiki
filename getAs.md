@@ -3,6 +3,8 @@ Gets bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```javascript
 bit.getAs(x, m);
 // x: an int32
@@ -22,7 +24,11 @@ bit.getAs(6, 5);
 // 4 (110,101 => 100)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)

@@ -1,5 +1,7 @@
 Swaps bit sequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 bit.swap(x, i, j, [n]);
 // x: an int32
@@ -21,7 +23,11 @@ bit.swap(0x4AAB, 8, 0, 8);
 // 43850 (0x4AAB => 0xAB4A)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR)
 
