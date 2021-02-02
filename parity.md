@@ -1,4 +1,5 @@
 Gets n-bit [parity]. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [count], [parity].
 
 ```javascript

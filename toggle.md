@@ -1,4 +1,5 @@
 Toggles a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 
