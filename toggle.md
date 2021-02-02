@@ -1,4 +1,12 @@
-Toggles a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Toggle a bit.
+[:package:](https://www.npmjs.com/package/@extra-bit/toggle)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
+[:running:](https://npm.runkit.com/@extra-bit/toggle)
+[:vhs:](https://asciinema.org/a/337102)
+[:moon:](https://www.npmjs.com/package/@extra-bit/toggle.min)
+[:scroll:](https://unpkg.com/@extra-bit/toggle/)
+[:newspaper:](https://nodef.github.io/extra-bit/)
+[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
 
 <br>
 
@@ -15,13 +23,13 @@ bit.toggle(x, i);
 const bit = require("extra-bit");
 
 bit.toggle(6, 0);
-// 7 (110,0 => 111)
+// 7 (110,0 ⇒ 111)
 
 bit.toggle(6, 1);
-// 4 (110,1 => 100)
+// 4 (110,1 ⇒ 100)
 
 bit.toggle(6, 2);
-// 2 (110,2 => 010)
+// 2 (110,2 ⇒ 010)
 ```
 
 <br>
@@ -35,11 +43,6 @@ bit.toggle(6, 2);
 - [How do you set, clear, and toggle a single bit?](https://stackoverflow.com/a/47990/1413259)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:running:]: https://npm.runkit.com/@extra-bit/toggle
-[:package:]: https://www.npmjs.com/package/@extra-bit/toggle
-[:moon:]: https://www.npmjs.com/package/@extra-bit/toggle.min
-[:ledger:]: https://unpkg.com/@extra-bit/toggle/
-[:vhs:]: https://asciinema.org/a/337102
 [toggle]: https://github.com/nodef/extra-bit/wiki/toggle
 [toggleAs]: https://github.com/nodef/extra-bit/wiki/toggleAs
 [get]: https://github.com/nodef/extra-bit/wiki/get

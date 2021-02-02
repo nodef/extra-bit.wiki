@@ -1,4 +1,12 @@
-Merges bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Merge bits as per mask.
+[:package:](https://www.npmjs.com/package/@extra-bit/merge)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
+[:running:](https://npm.runkit.com/@extra-bit/merge)
+[:vhs:](https://asciinema.org/a/319594)
+[:moon:](https://www.npmjs.com/package/@extra-bit/merge.min)
+[:scroll:](https://unpkg.com/@extra-bit/merge/)
+[:newspaper:](https://nodef.github.io/extra-bit/)
+[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
 
 > Similar: [merge], [interleave].
 
@@ -8,7 +16,7 @@ Merges bits as per mask. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 bit.merge(x, y, m);
 // x: first int32
 // y: second int32
-// m: bit mask (0 => from x)
+// m: bit mask (0 ⇒ from x)
 ```
 
 ```javascript
@@ -32,10 +40,5 @@ bit.merge(0xAAAA, 0xBBBB, 0x3333);
 
 - [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge)
 
-[:running:]: https://npm.runkit.com/@extra-bit/merge
-[:vhs:]: https://asciinema.org/a/319594
-[:package:]: https://www.npmjs.com/package/@extra-bit/merge
-[:moon:]: https://www.npmjs.com/package/@extra-bit/merge.min
-[:ledger:]: https://unpkg.com/@extra-bit/merge/
 [merge]: https://github.com/nodef/extra-bit/wiki/merge
 [interleave]: https://github.com/nodef/extra-bit/wiki/interleave

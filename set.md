@@ -1,4 +1,12 @@
-Sets a bit. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Set a bit.
+[:package:](https://www.npmjs.com/package/@extra-bit/set)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
+[:running:](https://npm.runkit.com/@extra-bit/set)
+[:vhs:](https://asciinema.org/a/319599)
+[:moon:](https://www.npmjs.com/package/@extra-bit/set.min)
+[:scroll:](https://unpkg.com/@extra-bit/set/)
+[:newspaper:](https://nodef.github.io/extra-bit/)
+[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
 
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
@@ -16,13 +24,13 @@ bit.set(x, i, [f]);
 const bit = require("extra-bit");
 
 bit.set(6, 0, 1);
-// 7 (110,0,1 => 111)
+// 7 (110,0,1 ⇒ 111)
 
 bit.set(6, 2, 1);
-// 6 (110,2,1 => 110)
+// 6 (110,2,1 ⇒ 110)
 
 bit.set(6, 2, 0);
-// 2 (110,2,0 => 010)
+// 2 (110,2,0 ⇒ 010)
 ```
 
 <br>
@@ -34,11 +42,6 @@ bit.set(6, 2, 0);
 - [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:running:]: https://npm.runkit.com/@extra-bit/set
-[:vhs:]: https://asciinema.org/a/319599
-[:package:]: https://www.npmjs.com/package/@extra-bit/set
-[:moon:]: https://www.npmjs.com/package/@extra-bit/set.min
-[:ledger:]: https://unpkg.com/@extra-bit/set/
 [set]: https://github.com/nodef/extra-bit/wiki/set
 [setAs]: https://github.com/nodef/extra-bit/wiki/setAs
 [get]: https://github.com/nodef/extra-bit/wiki/get

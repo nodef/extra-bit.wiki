@@ -1,4 +1,12 @@
-Interleaves bits of two int16s. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Interleave bits of two int16s.
+[:package:](https://www.npmjs.com/package/@extra-bit/interleave)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
+[:running:](https://npm.runkit.com/@extra-bit/interleave)
+[:vhs:](https://asciinema.org/a/319593)
+[:moon:](https://www.npmjs.com/package/@extra-bit/interleave.min)
+[:scroll:](https://unpkg.com/@extra-bit/interleave/)
+[:newspaper:](https://nodef.github.io/extra-bit/)
+[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
 
 > Similar: [merge], [interleave].
 
@@ -8,7 +16,7 @@ Interleaves bits of two int16s. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 bit.interleave(x, y);
 // x: first int16
 // y: second int16
-// --> int32
+// → int32
 ```
 
 ```javascript
@@ -33,10 +41,5 @@ bit.interleave(0x1234, 0x4321);
 - [Binary magic method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
-[:running:]: https://npm.runkit.com/@extra-bit/interleave
-[:vhs:]: https://asciinema.org/a/319593
-[:package:]: https://www.npmjs.com/package/@extra-bit/interleave
-[:moon:]: https://www.npmjs.com/package/@extra-bit/interleave.min
-[:ledger:]: https://unpkg.com/@extra-bit/interleave/
 [merge]: https://github.com/nodef/extra-bit/wiki/merge
 [interleave]: https://github.com/nodef/extra-bit/wiki/interleave

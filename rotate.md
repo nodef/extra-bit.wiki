@@ -1,4 +1,12 @@
-Rotates bits. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Rotate bits.
+[:package:](https://www.npmjs.com/package/@extra-bit/rotate)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
+[:running:](https://npm.runkit.com/@extra-bit/rotate)
+[:vhs:](https://asciinema.org/a/337097)
+[:moon:](https://www.npmjs.com/package/@extra-bit/rotate.min)
+[:scroll:](https://unpkg.com/@extra-bit/rotate/)
+[:newspaper:](https://nodef.github.io/extra-bit/)
+[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
 
 > Similar: [rotate], [reverse].
 
@@ -31,10 +39,5 @@ bit.rotate(0x11112222, -4);
 - [Implementing circular shifts: Circular shift](https://en.wikipedia.org/wiki/Circular_shift#Implementing_circular_shifts)
 - [Rotate: Bitwise operation](https://en.wikipedia.org/wiki/Bitwise_operation#Rotate)
 
-[:running:]: https://npm.runkit.com/@extra-bit/rotate
-[:package:]: https://www.npmjs.com/package/@extra-bit/rotate
-[:moon:]: https://www.npmjs.com/package/@extra-bit/rotate.min
-[:ledger:]: https://unpkg.com/@extra-bit/rotate/
-[:vhs:]: https://asciinema.org/a/337097
 [rotate]: https://github.com/nodef/extra-bit/wiki/rotate
 [reverse]: https://github.com/nodef/extra-bit/wiki/reverse
