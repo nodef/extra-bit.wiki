@@ -1,4 +1,4 @@
-Get n-bit [parity].
+Finds n-bit [parity].
 [:package:](https://www.npmjs.com/package/@extra-bit/parity)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/parity)

@@ -1,4 +1,4 @@
-Get bits as per mask.
+Gets bits as per mask.
 [:package:](https://www.npmjs.com/package/@extra-bit/get-as)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/get-as)

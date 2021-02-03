@@ -1,4 +1,4 @@
-Interleave bits of two int16s.
+Interleaves bits of two int16s.
 [:package:](https://www.npmjs.com/package/@extra-bit/interleave)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/interleave)

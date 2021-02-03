@@ -1,4 +1,4 @@
-Get index of first set bit from LSB.
+Finds index of first set bit from LSB.
 [:package:](https://www.npmjs.com/package/@extra-bit/scan)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/scan)

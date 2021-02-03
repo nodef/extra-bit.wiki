@@ -1,4 +1,4 @@
-Get index of first set bit from MSB.
+Finds index of first set bit from MSB.
 [:package:](https://www.npmjs.com/package/@extra-bit/scan-reverse)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/scan-reverse)

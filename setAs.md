@@ -1,4 +1,4 @@
-Set bits as per mask.
+Sets bits as per mask.
 [:package:](https://www.npmjs.com/package/@extra-bit/set-as)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/set-as)

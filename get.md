@@ -1,4 +1,4 @@
-Get a bit.
+Gets a bit.
 [:package:](https://www.npmjs.com/package/@extra-bit/get)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/get)

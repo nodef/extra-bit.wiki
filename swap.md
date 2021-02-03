@@ -1,4 +1,4 @@
-Swap bit sequences.
+Swaps bit sequences.
 [:package:](https://www.npmjs.com/package/@extra-bit/swap)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/swap)

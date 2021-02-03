@@ -1,4 +1,4 @@
-Reverse all bits.
+Reverses all bits.
 [:package:](https://www.npmjs.com/package/@extra-bit/reverse)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/reverse)
