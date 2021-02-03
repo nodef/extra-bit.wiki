@@ -1,4 +1,4 @@
-Sign extend [variable bit-width integer].
+[Sign extends] [variable bit-width integer].
 [:package:](https://www.npmjs.com/package/@extra-bit/sign-extend)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
 [:running:](https://npm.runkit.com/@extra-bit/sign-extend)
@@ -37,4 +37,5 @@ bit.signExtend(4, 3);
 
 - [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
 
+[Sign extends]: https://en.wikipedia.org/wiki/Sign_extension
 [variable bit-width integer]: https://en.wikipedia.org/wiki/Variable-length_quantity
