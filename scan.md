@@ -1,12 +1,4 @@
-Finds index of first set bit from LSB.
-[:package:](https://www.npmjs.com/package/@extra-bit/scan)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
-[:running:](https://npm.runkit.com/@extra-bit/scan)
-[:vhs:](https://asciinema.org/a/319597)
-[:moon:](https://www.npmjs.com/package/@extra-bit/scan.min)
-[:scroll:](https://unpkg.com/@extra-bit/scan/)
-[:newspaper:](https://nodef.github.io/extra-bit/)
-[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
+Find index of first set bit from LSB.
 
 > Alternatives: [scan], [scanReverse].
 
@@ -21,13 +13,13 @@ bit.scan(x);
 const bit = require("extra-bit");
 
 bit.scan(7);
-// 0 (111 ⇒ 0)
+// → 0 (111 ⇒ 0)
 
 bit.scan(12);
-// 2 (1100 ⇒ 2)
+// → 2 (1100 ⇒ 2)
 
 bit.scan(64);
-// 6 (1000000 ⇒ 6)
+// → 6 (1000000 ⇒ 6)
 ```
 
 <br>

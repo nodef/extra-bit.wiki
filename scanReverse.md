@@ -1,12 +1,4 @@
-Finds index of first set bit from MSB.
-[:package:](https://www.npmjs.com/package/@extra-bit/scan-reverse)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
-[:running:](https://npm.runkit.com/@extra-bit/scan-reverse)
-[:vhs:](https://asciinema.org/a/319598)
-[:moon:](https://www.npmjs.com/package/@extra-bit/scan-reverse.min)
-[:scroll:](https://unpkg.com/@extra-bit/scan-reverse/)
-[:newspaper:](https://nodef.github.io/extra-bit/)
-[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
+Find index of first set bit from MSB.
 
 > Alternatives: [scan], [scanReverse].
 
@@ -21,13 +13,13 @@ bit.scanReverse(x);
 const bit = require("extra-bit");
 
 bit.scanReverse(13);
-// 13 (1101 ⇒ 3)
+// → 13 (1101 ⇒ 3)
 
 bit.scanReverse(5);
-// 2 (101 ⇒ 2)
+// → 2 (101 ⇒ 2)
 
 bit.scanReverse(1);
-// 0 (1 ⇒ 0)
+// → 0 (1 ⇒ 0)
 ```
 
 <br>

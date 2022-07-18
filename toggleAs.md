@@ -1,12 +1,4 @@
-Toggles bits as per mask.
-[:package:](https://www.npmjs.com/package/@extra-bit/toggle-as)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
-[:running:](https://npm.runkit.com/@extra-bit/toggle-as)
-[:vhs:](https://asciinema.org/a/337103)
-[:moon:](https://www.npmjs.com/package/@extra-bit/toggle-as.min)
-[:scroll:](https://unpkg.com/@extra-bit/toggle-as/)
-[:newspaper:](https://nodef.github.io/extra-bit/)
-[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
+Toggle bits as per mask.
 
 <br>
 
@@ -23,13 +15,13 @@ bit.toggleAs(x, m);
 const bit = require("extra-bit");
 
 bit.toggleAs(6, 1);
-// 7 (110,000 ⇒ 111)
+// → 7 (110,000 ⇒ 111)
 
 bit.toggleAs(6, 7);
-// 1 (110,111 ⇒ 001)
+// → 1 (110,111 ⇒ 001)
 
 bit.toggleAs(6, 3);
-// 5 (110,011 ⇒ 101)
+// → 5 (110,011 ⇒ 101)
 ```
 
 <br>

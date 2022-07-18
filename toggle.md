@@ -1,12 +1,4 @@
-Toggles a bit.
-[:package:](https://www.npmjs.com/package/@extra-bit/toggle)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
-[:running:](https://npm.runkit.com/@extra-bit/toggle)
-[:vhs:](https://asciinema.org/a/337102)
-[:moon:](https://www.npmjs.com/package/@extra-bit/toggle.min)
-[:scroll:](https://unpkg.com/@extra-bit/toggle/)
-[:newspaper:](https://nodef.github.io/extra-bit/)
-[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
+Toggle bits at specified index.
 
 <br>
 
@@ -23,13 +15,13 @@ bit.toggle(x, i);
 const bit = require("extra-bit");
 
 bit.toggle(6, 0);
-// 7 (110,0 ⇒ 111)
+// → 7 (110,0 ⇒ 111)
 
 bit.toggle(6, 1);
-// 4 (110,1 ⇒ 100)
+// → 4 (110,1 ⇒ 100)
 
 bit.toggle(6, 2);
-// 2 (110,2 ⇒ 010)
+// → 2 (110,2 ⇒ 010)
 ```
 
 <br>

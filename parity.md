@@ -1,12 +1,4 @@
-Finds n-bit [parity].
-[:package:](https://www.npmjs.com/package/@extra-bit/parity)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-bit)
-[:running:](https://npm.runkit.com/@extra-bit/parity)
-[:vhs:](https://asciinema.org/a/319595)
-[:moon:](https://www.npmjs.com/package/@extra-bit/parity.min)
-[:scroll:](https://unpkg.com/@extra-bit/parity/)
-[:newspaper:](https://nodef.github.io/extra-bit/)
-[:blue_book:](https://github.com/nodef/extra-bit/wiki/)
+Calculate n-bit [parity].
 
 > Similar: [count], [parity].
 
@@ -22,16 +14,16 @@ bit.parity(x, [n]);
 const bit = require("extra-bit");
 
 bit.parity(7);
-// 1 (1,1,1 ⇒ 1)
+// → 1 (1,1,1 ⇒ 1)
 
 bit.parity(5);
-// 0 (1,0,1 ⇒ 0)
+// → 0 (1,0,1 ⇒ 0)
 
 bit.parity(8, 2);
-// 2 (10,00 ⇒ 10)
+// → 2 (10,00 ⇒ 10)
 
 bit.parity(63, 4);
-// 12 (11,1111 ⇒ 1100)
+// → 12 (11,1111 ⇒ 1100)
 ```
 
 <br>
