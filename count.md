@@ -5,20 +5,20 @@ Count bits set.
 <br>
 
 ```javascript
-bit.count(x);
+count(x)
 // x: an int32
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.count(7);
+xbit.count(7);
 // → 3 (111 ⇒ 3)
 
-bit.count(12);
+xbit.count(12);
 // → 2 (1100 ⇒ 2)
 
-bit.count(63);
+xbit.count(63);
 // → 6 (111111 ⇒ 6)
 ```
 

@@ -6,21 +6,21 @@ Get bits at specified index.
 <br>
 
 ```javascript
-bit.get(x, i);
+get(x, i)
 // x: an int32
 // i: bit index
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.get(6, 0);
+xbit.get(6, 0);
 // → 0 (110,0 ⇒ 0)
 
-bit.get(6, 1);
+xbit.get(6, 1);
 // → 1 (110,1 ⇒ 1)
 
-bit.get(6, 2);
+xbit.get(6, 2);
 // → 1 (110,2 ⇒ 1)
 ```
 

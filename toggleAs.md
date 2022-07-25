@@ -6,21 +6,21 @@ Toggle bits as per mask.
 > Similar: [get], [set], [toggle].
 
 ```javascript
-bit.toggleAs(x, m);
+toggleAs(x, m)
 // x: an int32
 // m: bit mask
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.toggleAs(6, 1);
+xbit.toggleAs(6, 1);
 // → 7 (110,000 ⇒ 111)
 
-bit.toggleAs(6, 7);
+xbit.toggleAs(6, 7);
 // → 1 (110,111 ⇒ 001)
 
-bit.toggleAs(6, 3);
+xbit.toggleAs(6, 3);
 // → 5 (110,011 ⇒ 101)
 ```
 

@@ -5,20 +5,20 @@ Find index of first set bit from LSB.
 <br>
 
 ```javascript
-bit.scan(x);
+scan(x)
 // x: an int32
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.scan(7);
+xbit.scan(7);
 // → 0 (111 ⇒ 0)
 
-bit.scan(12);
+xbit.scan(12);
 // → 2 (1100 ⇒ 2)
 
-bit.scan(64);
+xbit.scan(64);
 // → 6 (1000000 ⇒ 6)
 ```
 

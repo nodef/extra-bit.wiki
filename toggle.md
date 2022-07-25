@@ -6,21 +6,21 @@ Toggle bits at specified index.
 > Similar: [get], [set], [toggle].
 
 ```javascript
-bit.toggle(x, i);
+toggle(x, i)
 // x: an int32
 // i: bit index
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.toggle(6, 0);
+xbit.toggle(6, 0);
 // → 7 (110,0 ⇒ 111)
 
-bit.toggle(6, 1);
+xbit.toggle(6, 1);
 // → 4 (110,1 ⇒ 100)
 
-bit.toggle(6, 2);
+xbit.toggle(6, 2);
 // → 2 (110,2 ⇒ 010)
 ```
 

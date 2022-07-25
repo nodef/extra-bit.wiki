@@ -3,21 +3,21 @@
 <br>
 
 ```javascript
-bit.signExtend(x, [w]);
+signExtend(x, [w])
 // x: variable bit-width integer
 // w: bit width (32)
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.signExtend(15, 4);
+xbit.signExtend(15, 4);
 // → -1 (1111 ⇒ -1)
 
-bit.signExtend(3, 3);
+xbit.signExtend(3, 3);
 // → 3  (011 ⇒ 3)
 
-bit.signExtend(4, 3);
+xbit.signExtend(4, 3);
 // → -4 (100 ⇒ -4)
 ```
 

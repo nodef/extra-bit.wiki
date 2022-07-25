@@ -5,18 +5,18 @@ Rotate bits by a certain amount.
 <br>
 
 ```javascript
-bit.rotate(x, [n]);
+rotate(x, [n])
 // x: an int32
 // n: rotate amount (+ve: left, -ve: right)
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.rotate(0x11112222, 4);
+xbit.rotate(0x11112222, 4);
 // → 286401057 (0x11122221)
 
-bit.rotate(0x11112222, -4);
+xbit.rotate(0x11112222, -4);
 // → 554766882 (0x21111222)
 ```
 

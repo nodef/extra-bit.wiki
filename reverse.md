@@ -5,20 +5,20 @@ Reverse all bits.
 <br>
 
 ```javascript
-bit.reverse(x);
+reverse(x)
 // x: an int32
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.reverse(0xFFFF0000);
+xbit.reverse(0xFFFF0000);
 // → 65535 (0x0000FFFF)
 
-bit.reverse(0x00AABBCC);
+xbit.reverse(0x00AABBCC);
 // → 870143232 (0x33DD5500)
 
-bit.reverse(0x1234);
+xbit.reverse(0x1234);
 // → 742916096 (0x2C480000)
 ```
 

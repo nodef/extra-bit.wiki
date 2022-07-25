@@ -6,21 +6,21 @@ Get bits as per mask.
 <br>
 
 ```javascript
-bit.getAs(x, m);
+getAs(x, m)
 // x: an int32
 // m: bit mask
 ```
 
 ```javascript
-const bit = require("extra-bit");
+const xbit = require('extra-bit');
 
-bit.getAs(6, 4);
+xbit.getAs(6, 4);
 // → 4 (110,100 ⇒ 100)
 
-bit.getAs(6, 7);
+xbit.getAs(6, 7);
 // → 6 (110,111 ⇒ 110)
 
-bit.getAs(6, 5);
+xbit.getAs(6, 5);
 // → 4 (110,101 ⇒ 100)
 ```
 
